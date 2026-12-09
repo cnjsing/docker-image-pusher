@@ -1,1 +1,1 @@
-eugr/spark-vllm:latest
+https://hub.docker.com/r/eugr/spark-vllm:latest
