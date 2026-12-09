@@ -1,1 +1,1 @@
-ghcr.io/enntity/atlas-sparkglm:0.4.0
+eugr/spark-vllm:latest
